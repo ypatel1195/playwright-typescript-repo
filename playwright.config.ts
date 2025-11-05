@@ -60,5 +60,10 @@ export default defineConfig({
       name: 'Mobile Safari',
       use: { ...devices['iPhone 12'] },
     },
+    // Add this if you want a dedicated Android project
+    {
+      name: 'Android',
+      use: { ...devices['Pixel 5'] },
+    },
   ],
 });
