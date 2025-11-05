@@ -1,3 +1,4 @@
+//login-negative.spec.ts negative test cases
 import { test, expect } from '@playwright/test';
 import { LoginPage } from '../pom/LoginPage';
 
