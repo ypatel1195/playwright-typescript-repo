@@ -12,6 +12,6 @@
     "resolveJsonModule": true,
     "moduleResolution": "node"
   },
-  "include": ["tests/**/*", "**/*.ts"],
+  "include": ["tests/**/*", "**/*.ts", "utils/config.env"],
   "exclude": ["node_modules", "dist"]
 }
